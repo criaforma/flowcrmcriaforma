@@ -6,15 +6,15 @@
 /* Logo SUBIDO AI. O azul é cor de marca da logo (ativo da marca, como o
    arquivo original), não um accent de interface: só aparece no "AI". */
 :root {
-  --subido-blue: #2b6cf0;
+  --subido-blue: #F47757;
   /* sobre navy: o mesmo azul, mais claro, para manter contraste */
-  --subido-blue-light: #5b93ff;
-  --subido-blue-pale: #9cc0ff;
+  --subido-blue-light: #F68E73;
+  --subido-blue-pale: #D9CDEA;
 }
 :root[data-theme="dark"] {
-  --subido-blue: #4a86f7;
-  --subido-blue-light: #5b93ff;
-  --subido-blue-pale: #9cc0ff;
+  --subido-blue: #F47757;
+  --subido-blue-light: #F68E73;
+  --subido-blue-pale: #D9CDEA;
 }
 
 .subido-logo { color: var(--via-text-primary); }

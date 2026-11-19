@@ -225,20 +225,20 @@
 
   /* ─── Compatibilidade: tokens HSL antigos mapeados para novos valores ─── */
   --background:             0 0% 100%;
-  --foreground:             213 96% 9%;
+  --foreground:             272 25% 14%;
   --card:                   0 0% 98%;
-  --card-foreground:        213 96% 9%;
+  --card-foreground:        272 25% 14%;
   --popover:                0 0% 98%;
-  --popover-foreground:     213 96% 9%;
+  --popover-foreground:     272 25% 14%;
   /* --primary = --via-navy (#30243B) para alinhar botões/links shadcn à marca VIA */
   --primary:                272 24% 19%;
   --primary-foreground:     0 0% 100%;
   --secondary:              0 0% 96%;
-  --secondary-foreground:   213 96% 9%;
+  --secondary-foreground:   272 25% 14%;
   --muted:                  0 0% 89%;
   --muted-foreground:       213 40% 30%;
   --accent:                 0 0% 100%;
-  --accent-foreground:      213 96% 9%;
+  --accent-foreground:      272 25% 14%;
   /* Mesmo vermelho do --via-danger (#B83A3A): 5,3:1 com branco e com o fundo
      claro. O anterior (0 84% 60%) dava 3,8:1 no texto "Remover" e reprovava no axe. */
   --destructive:            0 52% 47%;
@@ -247,11 +247,11 @@
      (160 84% 39%) dava 2,6:1 e reprovava no axe nos selos "Conectado/Ativo". */
   /* Selo "Ativo/Conectado" (bg-success) e "Pendente" (bg-warning) em navy: o DS
      proíbe semáforo em chip. Verde fica só para presença online (--via-success). */
-  --success:                214 74% 14%;
+  --success:                272 24% 19%;
   --success-foreground:     0 0% 100%;
   --warning:                214 33% 92%;
   /* Texto navy sobre o navy claro: 13:1. */
-  --warning-foreground:     213 96% 9%;
+  --warning-foreground:     272 25% 14%;
   --border:                 0 0% 82%;
   --input:                  0 0% 82%;
   /* --ring = --via-navy (#30243B) — mesmo navy do --primary */
@@ -261,9 +261,9 @@
   --sidebar-foreground:     240 20% 95%;
   --sidebar-primary:        213 60% 12%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent:         213 96% 9%;
+  --sidebar-accent:         272 25% 14%;
   --sidebar-accent-foreground: 240 20% 95%;
-  --sidebar-border:         213 96% 9%;
+  --sidebar-border:         272 25% 14%;
   --sidebar-ring:           213 60% 12%;
   --accent-primary:         272 24% 19%;
   --accent-primary-hover:   272 24% 26%;
