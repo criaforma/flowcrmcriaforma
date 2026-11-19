@@ -344,8 +344,8 @@
      Same family for display + UI. Geist Mono para código.
      Italic é synthesized em Geist (não tem italic axis) — contraste
      editorial vem por peso + cor (não por inclinação). */
-  --via-font-display: 'Geist', 'Inter', system-ui, -apple-system, sans-serif;
-  --via-font:         'Geist', 'Inter', system-ui, -apple-system, sans-serif;
+  --via-font-display: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
+  --via-font:         'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
   --via-font-mono:    'Geist Mono', 'JetBrains Mono', ui-monospace, monospace;
 
   /* Weights */

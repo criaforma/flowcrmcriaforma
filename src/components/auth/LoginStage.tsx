@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { SubidoLogo } from "@/components/brand/subido-logo";
+import logoEscura from "@/assets/marca/logo-escura.png.asset.json";
 
 /**
  * Palco da tela de login (só em telas largas): a marca entra animada e, atrás
@@ -108,7 +108,7 @@ export interface StageCard {
  * plausíveis e redondos o bastante para não parecerem dado real.
  */
 export function LoginStage({
-  titulo = "Cada conversa vira negócio. Cada negócio, receita.",
+  titulo = "Ideias que viram realidade.",
   lead = "WhatsApp, Instagram, e-mail e voz atendidos pela IA, num funil que a equipe inteira enxerga e acompanha.",
   cards = [
     { rotulo: "Vendas · 30 dias", valor: 482.6, formato: "moeda-mil", sub: "18,4% vs. mês anterior", delta: true },
@@ -196,8 +196,8 @@ export function LoginStage({
           border-radius: var(--via-radius-2xl);
           overflow: hidden; isolation: isolate;
           background:
-            radial-gradient(720px 420px at 0% 0%, color-mix(in srgb, var(--subido-blue) 20%, transparent), transparent 60%),
-            radial-gradient(640px 460px at 100% 100%, color-mix(in srgb, var(--subido-blue) 14%, transparent), transparent 62%),
+            radial-gradient(720px 420px at 0% 0%, color-mix(in srgb, #F47757 20%, transparent), transparent 60%),
+            radial-gradient(640px 460px at 100% 100%, color-mix(in srgb, #F47757 14%, transparent), transparent 62%),
             linear-gradient(160deg, var(--via-navy) 0%, var(--via-navy-deep) 70%);
           color: var(--via-white);
           box-shadow: 0 1px 0 var(--via-edge-hi) inset, 0 30px 60px -36px var(--via-shadow-ink-60);
@@ -230,10 +230,10 @@ export function LoginStage({
         .lst-chart { position: absolute; left: -2%; right: -2%; bottom: 0; width: 104%; height: 72%; overflow: visible; }
         .lst-chart .lst-bar { fill: rgb(255 255 255 / 0.05); transform-box: fill-box; transform-origin: 50% 100%; }
         .lst-chart .lst-grid { stroke: rgb(255 255 255 / 0.07); stroke-dasharray: 2 6; }
-        .lst-chart .lst-line { fill: none; stroke: var(--subido-blue-light); stroke-width: 3; stroke-linecap: round; filter: drop-shadow(0 6px 14px color-mix(in srgb, var(--subido-blue) 55%, transparent)); }
+        .lst-chart .lst-line { fill: none; stroke: #F47757; stroke-width: 3; stroke-linecap: round; filter: drop-shadow(0 6px 14px color-mix(in srgb, #F47757 55%, transparent)); }
         .lst-chart .lst-area { fill: url(#lst-area-fill); }
-        .lst-live { fill: var(--subido-blue-light); }
-        .lst-live-ring { fill: none; stroke: var(--subido-blue-light); stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: lst-ping 2.4s ease-out 3s infinite; opacity: 0; }
+        .lst-live { fill: #F47757; }
+        .lst-live-ring { fill: none; stroke: #F47757; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: lst-ping 2.4s ease-out 3s infinite; opacity: 0; }
         @keyframes lst-ping { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
 
         /* cartões de vidro: 4 camadas do liquid glass (tinta, desfoque, linha, sombra) */
@@ -252,12 +252,12 @@ export function LoginStage({
         .lst-k { font-size: 12px; color: rgb(255 255 255 / 0.62); margin: 0 0 6px; }
         .lst-v { font-size: 24px; font-weight: var(--via-fw-medium); letter-spacing: var(--via-ls-tight); color: var(--via-white); font-variant-numeric: tabular-nums; margin: 0; line-height: 1.1; }
         .lst-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; }
-        .lst-delta { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; font-size: 11px; font-weight: var(--via-fw-medium); color: var(--subido-blue-pale); }
+        .lst-delta { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; font-size: 11px; font-weight: var(--via-fw-medium); color: #D9CDEA; }
         .lst-sub { margin-top: 6px; font-size: 11px; color: rgb(255 255 255 / 0.5); }
-        .lst-spark path { stroke: var(--subido-blue-light); }
+        .lst-spark path { stroke: #F47757; }
         .lst-dots { display: flex; gap: 4px; margin-top: 8px; }
         .lst-dots span { width: 18px; height: 6px; border-radius: 999px; background: rgb(255 255 255 / 0.18); }
-        .lst-dots span.on { background: var(--subido-blue-light); }
+        .lst-dots span.on { background: #F47757; }
 
         @media (prefers-reduced-motion: reduce) {
           .lst-title, .lst-lead, .lst-card, .lst-live-ring { animation: none; }
@@ -265,7 +265,7 @@ export function LoginStage({
       `}</style>
 
       <div className="lst-head">
-        <SubidoLogo height={56} animate="intro" loopEvery={9000} tone="inverse" title="subido AI" />
+        <img src={logoEscura.url} alt="Cria Forma" style={{ height: 64, width: "auto" }} />
         <h2 className="lst-title">{titulo}</h2>
         <p className="lst-lead">{lead}</p>
       </div>
@@ -274,8 +274,8 @@ export function LoginStage({
         <svg className="lst-chart" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none">
           <defs>
             <linearGradient id="lst-area-fill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" style={{ stopColor: "var(--subido-blue)", stopOpacity: 0.38 }} />
-              <stop offset="100%" style={{ stopColor: "var(--subido-blue)", stopOpacity: 0 }} />
+              <stop offset="0%" style={{ stopColor: "#F47757", stopOpacity: 0.38 }} />
+              <stop offset="100%" style={{ stopColor: "#F47757", stopOpacity: 0 }} />
             </linearGradient>
           </defs>
           {[0.25, 0.5, 0.75].map((f) => (

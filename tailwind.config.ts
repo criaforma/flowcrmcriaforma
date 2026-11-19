@@ -16,9 +16,9 @@ export default {
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },
     extend: {
       fontFamily: {
-        sans: ["'Geist'", "system-ui", "-apple-system", "sans-serif"],
+        sans: ["'Montserrat'", "system-ui", "-apple-system", "sans-serif"],
         mono: ["'Geist Mono'", "ui-monospace", "monospace"],
-        display: ["'Geist'", "system-ui", "sans-serif"],
+        display: ["'Montserrat'", "system-ui", "sans-serif"],
       },
       colors: {
         border:      "hsl(var(--border))",

@@ -24,8 +24,11 @@ export interface Marca {
   logo: { clara: string | null; escura: string | null };
 }
 
+import logoClara from "@/assets/marca/logo-clara.png.asset.json";
+import logoEscura from "@/assets/marca/logo-escura.png.asset.json";
+
 export const MARCA: Marca = {
-  nome: "Flow CRM",
-  descricao: "CRM com WhatsApp, e-mail e IA para a equipe comercial.",
-  logo: { clara: null, escura: null },
+  nome: "Cria Forma",
+  descricao: "Suas ideias ganham forma. CRM da Cria Forma com WhatsApp, Instagram e IA.",
+  logo: { clara: logoClara.url, escura: logoEscura.url },
 };
